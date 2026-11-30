@@ -1,0 +1,267 @@
+
+.feedback-page {
+  padding: 28px;
+  color: #f5f7fa;
+}
+
+.feedback-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.feedback-heading h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.feedback-heading p {
+  margin: 0;
+  color: #929baa;
+}
+
+.feedback-count {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 22px;
+  color: #20c9e8;
+  background: #171e29;
+  border: 1px solid #293443;
+  border-radius: 12px;
+}
+
+.feedback-count h3 {
+  margin: 0;
+  color: white;
+  font-size: 22px;
+}
+
+.feedback-count span {
+  color: #929baa;
+  font-size: 12px;
+}
+
+.feedback-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.feedback-form-card,
+.feedback-reviews {
+  padding: 24px;
+  background: #171e29;
+  border: 1px solid #293443;
+  border-radius: 13px;
+}
+
+.feedback-form-card h2,
+.feedback-reviews h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.feedback-subtitle {
+  margin: 0 0 22px;
+  color: #929baa;
+  font-size: 13px;
+}
+
+.feedback-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feedback-form-card label {
+  margin-top: 8px;
+  color: #c8d1dc;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.feedback-form-card select,
+.feedback-form-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  color: white;
+  background: #202a37;
+  border: 1px solid #354254;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+}
+
+.feedback-form-card select:focus,
+.feedback-form-card textarea:focus {
+  border-color: #20c9e8;
+}
+
+.feedback-form-card textarea {
+  resize: vertical;
+}
+
+.feedback-form-card select option {
+  background: #202a37;
+}
+
+.feedback-stars {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.feedback-stars button {
+  display: flex;
+  padding: 3px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.feedback-stars span {
+  margin-left: 10px;
+  color: #ffc44d;
+  font-size: 13px;
+}
+
+.feedback-submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 13px;
+  margin-top: 12px;
+  color: #07151b;
+  background: #20c9e8;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.feedback-submit:hover {
+  background: #5cdef3;
+}
+
+.feedback-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  margin-bottom: 15px;
+  color: #5de0a0;
+  background: #153e31;
+  border: 1px solid #28664c;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.feedback-note {
+  margin-top: 18px;
+  color: #929baa;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.feedback-reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feedback-empty {
+  padding: 50px 15px;
+  text-align: center;
+  color: #20c9e8;
+  border: 1px dashed #354254;
+  border-radius: 10px;
+}
+
+.feedback-empty h3 {
+  color: white;
+}
+
+.feedback-empty p {
+  color: #929baa;
+  font-size: 13px;
+}
+
+.review-card {
+  padding: 18px;
+  background: #202a37;
+  border: 1px solid #354254;
+  border-radius: 10px;
+}
+
+.review-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.review-card-top h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.review-card-top span {
+  color: #929baa;
+  font-size: 12px;
+}
+
+.review-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ffc44d;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.review-comment {
+  margin: 17px 0;
+  color: #c5cfda;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #354254;
+  color: #929baa;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .feedback-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .feedback-page {
+    padding: 18px;
+  }
+
+  .feedback-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .feedback-form-card,
+  .feedback-reviews {
+    padding: 18px;
+  }
+}
