@@ -6,7 +6,7 @@ require("dotenv").config();
 const connectDB = require("./config/db");
 
 // Import models
-const User = require("./models/user");
+const User = require("./models/User");
 
 // Import routes
 const authRoutes = require("./routes/authRoutes");
