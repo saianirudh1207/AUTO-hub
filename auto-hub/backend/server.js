@@ -26,13 +26,18 @@ const {
 const app = express();
 
 // Middleware
+app.use(express.json());
+
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://auto-hub-khaki.vercel.app",
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
-
-app.use(express.json());
 
 // Home route
 app.get("/", (req, res) => {
