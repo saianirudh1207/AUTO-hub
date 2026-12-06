@@ -2,7 +2,7 @@
 const Appointment = require("../models/Appointment");
 const Vehicle = require("../models/Vehicle");
 const Service = require("../models/Service");
-const User = require("../models/user");
+const User = require("../models/User");
 
 // CUSTOMER: Book an appointment
 const createAppointment = async (req, res) => {
